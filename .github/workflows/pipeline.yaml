@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@y5  # Use a specific version (v2) instead of @y5
+        uses: actions/checkout@v2  # This is the correct stable version
 
       - name: Set up Node.js
         uses: actions/setup-node@v3
